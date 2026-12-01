@@ -559,19 +559,13 @@ a {
 
 .skill-fill {
   height: 100%;
-  width: var(--target-width);
+  width: 0;
   border-radius: 999px;
-  transform-origin: left;
-  animation: fillBar 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: width 1.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@keyframes fillBar {
-  from {
-    transform: scaleX(0);
-  }
-  to {
-    transform: scaleX(1);
-  }
+.in-view .skill-fill {
+  width: var(--target-width);
 }
 
 .skill-fill.cyan {

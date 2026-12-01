@@ -137,7 +137,11 @@ export default function App() {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             setActiveSection(entry.target.id);
-            entry.target.classList.add('in-view');
+            requestAnimationFrame(() => {
+              requestAnimationFrame(() => {
+                entry.target.classList.add('in-view');
+              });
+            });
           }
         });
       },
