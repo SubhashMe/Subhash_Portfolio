@@ -151,7 +151,9 @@ a {
 }
 
 .drawer-header,
-.menu-toggle {
+.menu-toggle,
+.mobile-active-section,
+.drawer-backdrop {
   display: none;
 }
 
@@ -1019,6 +1021,24 @@ a {
     padding: 0.35rem;
     border-radius: 8px;
     cursor: pointer;
+  }
+
+  .mobile-active-section {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 0.1rem;
+  }
+
+  .drawer-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 150;
   }
 
   .nav-drawer {

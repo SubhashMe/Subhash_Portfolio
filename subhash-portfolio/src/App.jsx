@@ -39,11 +39,11 @@ const SKILL_CATEGORIES = [
     color: 'cyan',
     icon: Globe,
     items: [
-      { name: 'React.js', level: 92 },
-      { name: 'Next.js', level: 88 },
-      { name: 'Tailwind CSS', level: 90 },
-      { name: 'HTML5', level: 96 },
-      { name: 'CSS3', level: 92 },
+      { name: 'React.js', level: 50 },
+      { name: 'Next.js', level: 50 },
+      { name: 'Tailwind CSS', level: 50 },
+      { name: 'HTML5', level: 50 },
+      { name: 'CSS3', level: 50 },
     ],
   },
   {
@@ -51,10 +51,10 @@ const SKILL_CATEGORIES = [
     color: 'pink',
     icon: Server,
     items: [
-      { name: 'Node.js', level: 88 },
-      { name: 'Express.js', level: 86 },
-      { name: 'REST APIs', level: 92 },
-      { name: 'JavaScript (ES6+)', level: 94 },
+      { name: 'Node.js', level: 50 },
+      { name: 'Express.js', level: 50 },
+      { name: 'REST APIs', level: 50 },
+      { name: 'JavaScript (ES6+)', level: 50 },
     ],
   },
   {
@@ -62,9 +62,9 @@ const SKILL_CATEGORIES = [
     color: 'green',
     icon: Database,
     items: [
-      { name: 'PostgreSQL', level: 88 },
-      { name: 'SQL', level: 86 },
-      { name: 'Database Design', level: 84 },
+      { name: 'PostgreSQL', level: 50 },
+      { name: 'SQL', level: 50 },
+      { name: 'Database Design', level: 50 },
     ],
   },
   {
@@ -72,11 +72,11 @@ const SKILL_CATEGORIES = [
     color: 'amber',
     icon: Wrench,
     items: [
-      { name: 'Git', level: 92 },
-      { name: 'GitHub', level: 92 },
-      { name: 'Postman', level: 90 },
-      { name: 'Vercel', level: 90 },
-      { name: 'VS Code', level: 95 },
+      { name: 'Git', level: 50 },
+      { name: 'GitHub', level: 50 },
+      { name: 'Postman', level: 50 },
+      { name: 'Vercel', level: 50 },
+      { name: 'VS Code', level: 50 },
     ],
   },
   {
@@ -84,10 +84,10 @@ const SKILL_CATEGORIES = [
     color: 'purple',
     icon: Layers,
     items: [
-      { name: 'Full-Stack Development', level: 92 },
-      { name: 'Responsive Web Design', level: 95 },
-      { name: 'Authentication Flows', level: 88 },
-      { name: 'API Integration', level: 90 },
+      { name: 'Full-Stack Development', level: 50 },
+      { name: 'Responsive Web Design', level: 50 },
+      { name: 'Authentication Flows', level: 50 },
+      { name: 'API Integration', level: 50 },
     ],
   },
 ];

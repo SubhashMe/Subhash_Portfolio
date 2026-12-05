@@ -17,12 +17,19 @@ export default function Navbar({ activeSection }) {
     setMenuOpen(false);
   };
 
+  const activeLabel =
+    NAV_ITEMS.find((item) => item.id === activeSection)?.label || 'Home';
+
   return (
     <header className="floating-nav-wrap">
       <div className="floating-nav">
         <a href="#home" className="nav-brand" onClick={handleNavClick}>
           <span className="brand-code">&lt;SM/&gt;</span>
         </a>
+
+        <span className="mobile-active-section" aria-live="polite">
+          {activeLabel}
+        </span>
 
         <button
           type="button"
@@ -34,6 +41,14 @@ export default function Navbar({ activeSection }) {
           {menuOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
       </div>
+
+      {menuOpen && (
+        <div
+          className="drawer-backdrop"
+          onClick={handleNavClick}
+          aria-hidden="true"
+        />
+      )}
 
       <nav className={`nav-drawer ${menuOpen ? 'open' : ''}`} aria-label="Primary">
         <div className="drawer-header">
